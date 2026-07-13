@@ -1,0 +1,18 @@
+{
+  "id": "mod-manager",
+  "name": "Mod Manager",
+  "author": "PLUUUX Solutions",
+  "version": "1.3.0",
+  "description": "One-click GitHub mod installer and uninstaller for Pelican servers with admin catalog entries, categories, folder targets, image cards, automatic ZIP extraction, stale archive cleanup for reinstalling large mods, foreground downloads with extended timeout support, egg restrictions, optional FiveM server.cfg ensure injection, install confirmation modals, installed-state tracking, and a clean card-only server UI.",
+  "category": "plugin",
+  "url": "",
+  "update_url": "",
+  "namespace": "PelicanModManager",
+  "class": "ModManagerPlugin",
+  "panels": [
+    "admin",
+    "server"
+  ],
+  "panel_version": null,
+  "composer_packages": []
+}
