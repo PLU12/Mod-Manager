@@ -4,50 +4,6 @@ One-click GitHub-based mod installer / uninstaller for Pelican Panel servers.
 
 This version is built for a controlled admin catalog. Admins add a mod/resource from the Pelican admin panel by entering the mod name, GitHub direct download link, allowed egg, and install folder. Users only see mods that match their server egg.
 
-## 1.2.6 update
-
-- Replaced the browser confirm popup with a cleaner in-page confirmation modal for install/uninstall.
-- Added installed-state tracking in `storage/app/pelicanmodmanager/installed.json`.
-- The Install button now changes to a disabled **Installed** button after a successful install.
-- Uninstall clears the installed state so the mod can be installed again.
-
-## 1.2.5 update
-
-- Made the left-side thumbnail smaller.
-- Shortened the server mod cards.
-- Added a responsive 3-column card grid on large screens.
-- Reworked Install and Uninstall into proper compact buttons.
-- Kept the server cards simple: image, name, description, Install, and Uninstall only.
-
-## 1.2.2 update
-
-- Removed the server-side summary/stat boxes: Available, Categories, and Server egg.
-- Removed the Browse categories area, category filter buttons, and Search mods box.
-- Server-side Mod Manager now only shows the available mod cards.
-- Kept category/version/ZIP badges on the cards and kept the existing install/uninstall logic.
-
-## What changed
-
-- Namespace changed from `EVH\\ModManager` to `PelicanModManager`.
-- Admin page now has **Add Mod**, **Edit**, and **Delete** for admin-created catalog entries.
-- Admin-created entries are stored in:
-
-```text
-storage/app/pelicanmodmanager/catalog.json
-```
-
-- Users can one-click **Install** and **Uninstall** from the card-only server page. Install/uninstall uses an in-page confirmation modal instead of a browser popup.
-- Supports direct GitHub release asset links such as:
-
-```text
-https://github.com/TomGrobbe/vMenu/releases/download/v3.8.21/vMenu-3.8.21.zip
-```
-
-- Supports install folders like `/mods`, `/plugins`, `/resources`, or any folder inside the server files.
-- Supports egg restrictions by egg ID, egg name, egg tag, egg UUID, or server ID.
-- ZIP downloads are pulled in foreground mode, then auto-extracted by default.
-- GitHub ZIP releases can be deleted after extraction so users do not get left with only `vMenu-3.8.21.zip`.
-
 ## Install
 
 1. Upload `mod-manager.zip` in Pelican Admin > Plugins > Import.
